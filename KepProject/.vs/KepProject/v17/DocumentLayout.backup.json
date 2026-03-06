@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\panos\\source\\repos\\KepProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\citizen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\citizen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\preedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\preedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\insert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\insert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\kep_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\kep_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\insert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\insert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|c:\\users\\panos\\source\\repos\\kepproject\\kepproject\\managedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7E3A72-5CD0-4192-9D6B-1BD00CB6DB3D}|KepProject\\KepProject.csproj|solutionrelative:kepproject\\managedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ManageDB.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\ManageDB.cs",
+              "RelativeDocumentMoniker": "KepProject\\ManageDB.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\ManageDB.cs",
+              "RelativeToolTip": "KepProject\\ManageDB.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:59:13.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Edit.cs",
+              "RelativeDocumentMoniker": "KepProject\\Edit.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Edit.cs",
+              "RelativeToolTip": "KepProject\\Edit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:58:46.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Insert.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Insert.cs",
+              "RelativeDocumentMoniker": "KepProject\\Insert.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Insert.cs*",
+              "RelativeToolTip": "KepProject\\Insert.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCAAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:55:05.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Kep_Menu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Kep_Menu.cs",
+              "RelativeDocumentMoniker": "KepProject\\Kep_Menu.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Kep_Menu.cs [Design]",
+              "RelativeToolTip": "KepProject\\Kep_Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:42:35.498Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Insert.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Insert.cs",
+              "RelativeDocumentMoniker": "KepProject\\Insert.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Insert.cs [Design]*",
+              "RelativeToolTip": "KepProject\\Insert.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:42:33.38Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Show.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Show.cs",
+              "RelativeDocumentMoniker": "KepProject\\Show.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Show.cs [Design]",
+              "RelativeToolTip": "KepProject\\Show.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:42:40.297Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Delete.cs",
+              "RelativeDocumentMoniker": "KepProject\\Delete.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Delete.cs [Design]",
+              "RelativeToolTip": "KepProject\\Delete.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:42:21.736Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "preEdit.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\preEdit.cs",
+              "RelativeDocumentMoniker": "KepProject\\preEdit.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\preEdit.cs [Design]",
+              "RelativeToolTip": "KepProject\\preEdit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:42:38.022Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Edit.cs",
+              "RelativeDocumentMoniker": "KepProject\\Edit.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Edit.cs [Design]",
+              "RelativeToolTip": "KepProject\\Edit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:42:28.307Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Citizen.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Citizen.cs",
+              "RelativeDocumentMoniker": "KepProject\\Citizen.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\KepProject\\KepProject\\Citizen.cs*",
+              "RelativeToolTip": "KepProject\\Citizen.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T10:44:41.571Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

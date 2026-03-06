@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|C:\\Users\\panos\\source\\repos\\StoryReaderProject\\storyreader\\storyreaderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|solutionrelative:storyreader\\storyreaderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|C:\\Users\\panos\\source\\repos\\StoryReaderProject\\storyreader\\categorysave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|solutionrelative:storyreader\\categorysave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|c:\\users\\panos\\source\\repos\\storyreaderproject\\storyreader\\storyresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|solutionrelative:storyreader\\storyresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|C:\\Users\\panos\\source\\repos\\StoryReaderProject\\storyreader\\categorysave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|solutionrelative:storyreader\\categorysave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|C:\\Users\\panos\\source\\repos\\StoryReaderProject\\storyreader\\storyreaderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|solutionrelative:storyreader\\storyreaderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|C:\\Users\\panos\\source\\repos\\StoryReaderProject\\storyreader\\categoryload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|solutionrelative:storyreader\\categoryload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|C:\\Users\\panos\\source\\repos\\StoryReaderProject\\storyreader\\categoryload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|solutionrelative:storyreader\\categoryload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|C:\\Users\\panos\\source\\repos\\StoryReaderProject\\storyreader\\databaseuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4852966F-CC7C-4F43-910E-A69E17DE6789}|StoryReader\\StoryReaderProject.csproj|solutionrelative:storyreader\\databaseuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StoryReaderForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\StoryReaderForm.cs",
+              "RelativeDocumentMoniker": "StoryReader\\StoryReaderForm.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\StoryReaderForm.cs [Design]",
+              "RelativeToolTip": "StoryReader\\StoryReaderForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T17:08:52.339Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StoryReaderForm.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\StoryReaderForm.cs",
+              "RelativeDocumentMoniker": "StoryReader\\StoryReaderForm.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\StoryReaderForm.cs",
+              "RelativeToolTip": "StoryReader\\StoryReaderForm.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwCcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T11:44:31.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryLoad.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\CategoryLoad.cs",
+              "RelativeDocumentMoniker": "StoryReader\\CategoryLoad.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\CategoryLoad.cs [Design]",
+              "RelativeToolTip": "StoryReader\\CategoryLoad.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T13:44:10.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryLoad.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\CategoryLoad.cs",
+              "RelativeDocumentMoniker": "StoryReader\\CategoryLoad.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\CategoryLoad.cs",
+              "RelativeToolTip": "StoryReader\\CategoryLoad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T13:44:41.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategorySave.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\CategorySave.cs",
+              "RelativeDocumentMoniker": "StoryReader\\CategorySave.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\CategorySave.cs [Design]",
+              "RelativeToolTip": "StoryReader\\CategorySave.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T12:24:51.282Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategorySave.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\CategorySave.cs",
+              "RelativeDocumentMoniker": "StoryReader\\CategorySave.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\CategorySave.cs",
+              "RelativeToolTip": "StoryReader\\CategorySave.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T12:25:08.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StoryResponse.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\StoryResponse.cs",
+              "RelativeDocumentMoniker": "StoryReader\\StoryResponse.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\StoryResponse.cs",
+              "RelativeToolTip": "StoryReader\\StoryResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T17:17:36.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataBaseUser.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\DataBaseUser.cs",
+              "RelativeDocumentMoniker": "StoryReader\\DataBaseUser.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\StoryReaderProject\\StoryReader\\DataBaseUser.cs",
+              "RelativeToolTip": "StoryReader\\DataBaseUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T17:13:00.658Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

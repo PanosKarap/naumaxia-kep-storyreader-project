@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoryReaderProject", "StoryReader\StoryReaderProject.csproj", "{4852966F-CC7C-4F43-910E-A69E17DE6789}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4852966F-CC7C-4F43-910E-A69E17DE6789}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4852966F-CC7C-4F43-910E-A69E17DE6789}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4852966F-CC7C-4F43-910E-A69E17DE6789}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4852966F-CC7C-4F43-910E-A69E17DE6789}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {02241950-5AC3-4D91-B1E1-C5F9DAC05B03}
+	EndGlobalSection
+EndGlobal

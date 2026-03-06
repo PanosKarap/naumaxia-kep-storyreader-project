@@ -1,0 +1,48 @@
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\KepProject.exe.config
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\KepProject.exe
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\KepProject.pdb
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.csproj.AssemblyReference.cache
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.Properties.Resources.resources
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.csproj.GenerateResource.cache
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.csproj.CoreCompileInputs.cache
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.exe
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.pdb
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.Insert.resources
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.Show.resources
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\EntityFramework.dll
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\System.Data.SQLite.dll
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\EntityFramework.xml
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\panos\source\repos\KepProject\KepProject\bin\Debug\System.Data.SQLite.xml
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.csproj.Up2Date
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.Edit.resources
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.preEdit.resources
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.Delete.resources
+C:\Users\panos\source\repos\KepProject\KepProject\obj\Debug\KepProject.Kep_Menu.resources
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.csproj.AssemblyReference.cache
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.Edit.resources
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.Insert.resources
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.Kep_Menu.resources
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.Delete.resources
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.preEdit.resources
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.Properties.Resources.resources
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.Show.resources
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.csproj.GenerateResource.cache
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.csproj.CoreCompileInputs.cache
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.exe
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.pdb
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\KepProject.exe.config
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\KepProject.exe
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\KepProject.pdb
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\EntityFramework.dll
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\System.Data.SQLite.dll
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\EntityFramework.xml
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\bin\Debug\System.Data.SQLite.xml
+C:\Users\panos\Desktop\Ομαδική Εργασία C#\KepProject\KepProject\obj\Debug\KepProject.csproj.Up2Date

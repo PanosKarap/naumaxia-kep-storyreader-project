@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\panos\\source\\repos\\MenuProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D3E74B-0AC4-4E5A-AD71-BBF19A0EEE69}|MenuProject\\MenuProject.csproj|c:\\users\\panos\\source\\repos\\menuproject\\menuproject\\menu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D3E74B-0AC4-4E5A-AD71-BBF19A0EEE69}|MenuProject\\MenuProject.csproj|solutionrelative:menuproject\\menu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D3E74B-0AC4-4E5A-AD71-BBF19A0EEE69}|MenuProject\\MenuProject.csproj|c:\\users\\panos\\source\\repos\\menuproject\\menuproject\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0D3E74B-0AC4-4E5A-AD71-BBF19A0EEE69}|MenuProject\\MenuProject.csproj|solutionrelative:menuproject\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D3E74B-0AC4-4E5A-AD71-BBF19A0EEE69}|MenuProject\\MenuProject.csproj|c:\\users\\panos\\source\\repos\\menuproject\\menuproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D3E74B-0AC4-4E5A-AD71-BBF19A0EEE69}|MenuProject\\MenuProject.csproj|solutionrelative:menuproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D3E74B-0AC4-4E5A-AD71-BBF19A0EEE69}|MenuProject\\MenuProject.csproj|c:\\users\\panos\\source\\repos\\menuproject\\menuproject\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D3E74B-0AC4-4E5A-AD71-BBF19A0EEE69}|MenuProject\\MenuProject.csproj|solutionrelative:menuproject\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Menu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\MenuProject\\MenuProject\\Menu.cs",
+              "RelativeDocumentMoniker": "MenuProject\\Menu.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\MenuProject\\MenuProject\\Menu.cs [Design]",
+              "RelativeToolTip": "MenuProject\\Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T11:09:15.198Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\MenuProject\\MenuProject\\Program.cs",
+              "RelativeDocumentMoniker": "MenuProject\\Program.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\MenuProject\\MenuProject\\Program.cs",
+              "RelativeToolTip": "MenuProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T11:07:01.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\MenuProject\\MenuProject\\Menu.Designer.cs",
+              "RelativeDocumentMoniker": "MenuProject\\Menu.Designer.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\MenuProject\\MenuProject\\Menu.Designer.cs*",
+              "RelativeToolTip": "MenuProject\\Menu.Designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T11:06:48.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\MenuProject\\MenuProject\\Menu.cs",
+              "RelativeDocumentMoniker": "MenuProject\\Menu.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\MenuProject\\MenuProject\\Menu.cs",
+              "RelativeToolTip": "MenuProject\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T11:06:37.109Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

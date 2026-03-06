@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\managenaumaxiadb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\managenaumaxiadb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\naumaxia_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\naumaxia_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\gameplay.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\gameplay.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\restartprompt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\restartprompt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\statistics.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\statistics.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\restartprompt.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\restartprompt.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|c:\\users\\panos\\source\\repos\\naumaxia_kep_storyreader_project\\omadikhergasia\\naumaxia_menu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55077993-0967-4ABE-8F30-32E2BE86206C}|OmadikhErgasia\\OmadikhErgasia.csproj|solutionrelative:omadikhergasia\\naumaxia_menu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Gameplay.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Gameplay.Designer.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\Gameplay.Designer.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Gameplay.Designer.cs",
+              "RelativeToolTip": "OmadikhErgasia\\Gameplay.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:10:55.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Statistics.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Statistics.Designer.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\Statistics.Designer.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Statistics.Designer.cs",
+              "RelativeToolTip": "OmadikhErgasia\\Statistics.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:10:43.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RestartPrompt.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\RestartPrompt.Designer.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\RestartPrompt.Designer.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\RestartPrompt.Designer.cs",
+              "RelativeToolTip": "OmadikhErgasia\\RestartPrompt.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:10:37.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Show.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Show.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\Show.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Show.cs",
+              "RelativeToolTip": "OmadikhErgasia\\Show.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:09:40.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RestartPrompt.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\RestartPrompt.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\RestartPrompt.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\RestartPrompt.cs",
+              "RelativeToolTip": "OmadikhErgasia\\RestartPrompt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:08:35.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Player.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\Player.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Player.cs",
+              "RelativeToolTip": "OmadikhErgasia\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:08:06.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Statistics.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Statistics.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\Statistics.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Statistics.cs",
+              "RelativeToolTip": "OmadikhErgasia\\Statistics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:07:42.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Gameplay.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Gameplay.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\Gameplay.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Gameplay.cs",
+              "RelativeToolTip": "OmadikhErgasia\\Gameplay.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwCgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:06:09.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Menu.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\Menu.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Menu.cs",
+              "RelativeToolTip": "OmadikhErgasia\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:03:38.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Naumaxia_Menu.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Naumaxia_Menu.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\Naumaxia_Menu.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Naumaxia_Menu.cs",
+              "RelativeToolTip": "OmadikhErgasia\\Naumaxia_Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:04:29.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageNaumaxiaDB.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\ManageNaumaxiaDB.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\ManageNaumaxiaDB.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\ManageNaumaxiaDB.cs",
+              "RelativeToolTip": "OmadikhErgasia\\ManageNaumaxiaDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:05:32.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Naumaxia_Menu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Naumaxia_Menu.Designer.cs",
+              "RelativeDocumentMoniker": "OmadikhErgasia\\Naumaxia_Menu.Designer.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\Naumaxia_Kep_StoryReader_Project\\OmadikhErgasia\\Naumaxia_Menu.Designer.cs",
+              "RelativeToolTip": "OmadikhErgasia\\Naumaxia_Menu.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T17:05:13.335Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|c:\\users\\panos\\source\\repos\\naumaxiaproject\\naumaxiaproject\\managedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\managedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\naumaxiaproject\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\naumaxiaproject\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\naumaxiaproject\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\naumaxiaproject\\naumaxia_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\naumaxia_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\naumaxiaproject\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\naumaxiaproject\\restartprompt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\restartprompt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\naumaxiaproject\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\naumaxiaproject\\restartprompt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\restartprompt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\naumaxiaproject\\naumaxia_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1F89A4D-3093-405C-9C0D-378DC023ACAE}|NaumaxiaProject\\NaumaxiaProject.csproj|solutionrelative:naumaxiaproject\\naumaxia_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Naumaxia_Menu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Naumaxia_Menu.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\Naumaxia_Menu.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Naumaxia_Menu.cs [Design]",
+              "RelativeToolTip": "NaumaxiaProject\\Naumaxia_Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T11:40:50.712Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Naumaxia_Menu.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Naumaxia_Menu.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\Naumaxia_Menu.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Naumaxia_Menu.cs",
+              "RelativeToolTip": "NaumaxiaProject\\Naumaxia_Menu.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T13:49:02.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Gameplay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Gameplay.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\Gameplay.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Gameplay.cs [Design]",
+              "RelativeToolTip": "NaumaxiaProject\\Gameplay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T14:17:34.52Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Gameplay.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Gameplay.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\Gameplay.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Gameplay.cs",
+              "RelativeToolTip": "NaumaxiaProject\\Gameplay.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAPEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T14:18:00.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RestartPrompt.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\RestartPrompt.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\RestartPrompt.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\RestartPrompt.cs [Design]",
+              "RelativeToolTip": "NaumaxiaProject\\RestartPrompt.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T11:29:02.75Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RestartPrompt.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\RestartPrompt.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\RestartPrompt.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\RestartPrompt.cs",
+              "RelativeToolTip": "NaumaxiaProject\\RestartPrompt.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T11:29:37.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Statistics.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Statistics.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\Statistics.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Statistics.cs [Design]",
+              "RelativeToolTip": "NaumaxiaProject\\Statistics.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T14:17:50.879Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Statistics.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Statistics.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\Statistics.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Statistics.cs",
+              "RelativeToolTip": "NaumaxiaProject\\Statistics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T14:18:04.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Player.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\Player.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\Player.cs",
+              "RelativeToolTip": "NaumaxiaProject\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T14:00:49.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageDB.cs",
+              "DocumentMoniker": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\ManageDB.cs",
+              "RelativeDocumentMoniker": "NaumaxiaProject\\ManageDB.cs",
+              "ToolTip": "C:\\Users\\panos\\source\\repos\\NaumaxiaProject\\NaumaxiaProject\\ManageDB.cs",
+              "RelativeToolTip": "NaumaxiaProject\\ManageDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T14:00:28.925Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
